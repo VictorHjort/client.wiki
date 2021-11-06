@@ -10,7 +10,9 @@ Points are calculated from the associated question being either added or deducte
 
 When no more questions are left the player with the most points will be declared winner.
 
-How to run the game: Unszip the files from the folder collectively to where you please. Run the executable file". For further development, the graphic components of the project is made with JavaFX.
+How to run the game: 
+
+Unszip the files from the folder collectively to where you please. Run the executable file". For further development, the graphic components of the project is made with JavaFX.
 
 How to join a game:
 
