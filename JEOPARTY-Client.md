@@ -29,6 +29,8 @@ Welcome to group 301 programming mini-project wiki!
 
 
 Link to github client repository:
+https://github.com/VictorHjort/frontEnd
 
 Link to github server repository:
+https://github.com/Julius-Winther/PCSS-G301
 
